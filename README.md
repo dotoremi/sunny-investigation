@@ -16,7 +16,7 @@
 5. main에 올리면 1~2분 뒤 사이트에 반영됨
 
 ## 문의 양식
-넷리파이 폼(name="inquiry"). 알림 메일은 넷리파이 화면 Forms → Form notifications에서 khj@sunnyhr.co.kr로 설정.
+Web3Forms로 전송(넷리파이 무료 요금제는 문의 알림 메일이 안 됨). access_key는 index.html 문의 양식 안에 있음. 받는 메일 주소는 web3forms.com 대시보드에서 변경.
 
 ## 공개 전 확인
 - 기본 비용(현재 300만원~), 개인정보 보관 기간(상담 종료 후 1년), 처리방침 시행일
