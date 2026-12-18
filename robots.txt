@@ -1,4 +1,18 @@
 User-agent: *
 Allow: /
 Disallow: /columns/_template.html
+
+# AI 검색 (ChatGPT, Claude, Gemini, Perplexity 등) 허용
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: PerplexityBot
+User-agent: Bingbot
+Allow: /
+Disallow: /columns/_template.html
+
 Sitemap: https://sunnyjosa.com/sitemap.xml
