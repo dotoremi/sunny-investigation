@@ -193,3 +193,13 @@ footer a{color:var(--muted)}
 .btn.sm{padding:8px 18px;font-size:14px;box-shadow:none}
 section{scroll-margin-top:64px}
 @media (max-width:760px){.stick .links{display:none}.stick .btn.sm{margin-left:auto}}
+
+.plan-head .cond .sep{font-style:normal;margin:0 8px;opacity:.7}
+.plan li,.plan-foot,.doc p{text-wrap:pretty}
+@media (max-width:760px){
+  .plan-head .cond>span{display:block}
+  .plan-head .cond .sep{display:none}
+  .plan .col{padding:22px 18px 20px}
+  .plan li{font-size:14.5px;padding-left:26px;letter-spacing:-.01em}
+  .plan-foot{font-size:13.5px;padding:14px 18px;text-wrap:balance}
+}
