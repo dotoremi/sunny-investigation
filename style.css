@@ -250,3 +250,4 @@ section{scroll-margin-top:64px}
 .ab-more{text-align:center;font-size:14px;color:var(--muted);margin:28px auto 0;max-width:640px;line-height:1.8}
 .ab-more a{color:var(--deep)}
 .ab-more{text-wrap:balance}
+.ab-more{max-width:860px}
