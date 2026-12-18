@@ -245,3 +245,5 @@ section{scroll-margin-top:64px}
 .who .name{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .who .name a.more{font-size:13.5px;font-weight:600;color:var(--accent);text-decoration:none;border:1px solid var(--rule);border-radius:20px;padding:3px 12px;white-space:nowrap}
 .who .name a.more:hover{background:var(--card)}
+
+.stick.sub{position:sticky;transform:none}
