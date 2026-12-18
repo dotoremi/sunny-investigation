@@ -166,3 +166,11 @@ footer a{color:var(--muted)}
 .collist a{text-decoration:none;color:var(--ink);font-weight:700;font-size:18px}
 .collist .d{display:block;color:var(--muted);font-size:13px;margin-bottom:4px}
 .back{display:inline-block;margin-top:40px;color:var(--deep);font-size:15px}
+
+.done{min-height:calc(100vh - 220px);display:grid;place-items:center;padding:60px 20px;background:linear-gradient(180deg,var(--sky) 0,#f6f9fd 60%,#fff 100%)}
+.done-card{background:#fff;border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:var(--r);box-shadow:var(--shadow);text-align:center;padding:44px 40px 40px;max-width:520px;width:100%}
+.done-card .ok{width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:var(--accent);color:#fff;font:700 26px/56px sans-serif}
+.done-card h1{font-size:clamp(22px,4vw,28px);color:var(--ink);margin:0 0 14px}
+.done-card p{margin:0 0 6px;color:var(--text)}
+.done-card .tel{margin-bottom:28px}
+.done-card .tel a{color:var(--deep);font-weight:700;text-decoration:none}
