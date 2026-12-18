@@ -229,3 +229,7 @@ section{scroll-margin-top:64px}
 @media (max-width:760px){.ab-intro .q{white-space:normal}}
 .ab-intro h1 small.pre{display:block;margin:0 0 2px;font-size:15px;font-weight:600;color:var(--accent);letter-spacing:.1em}
 .qa p+p{margin-top:-8px}
+/* 하위 페이지 상단바: 고정 + 문의 버튼 */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px)}
+.topbar a.home{display:inline-block;padding:8px 18px;border-radius:30px;background:var(--accent);color:#fff;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 3px 10px rgba(70,125,190,.25);transition:transform .15s}
+.topbar a.home:hover{transform:translateY(-1px)}
