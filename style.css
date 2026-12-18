@@ -182,3 +182,14 @@ footer a{color:var(--muted)}
 .done-card p{margin:0 0 6px;color:var(--text)}
 .done-card .tel{margin-bottom:28px}
 .done-card .tel a{color:var(--deep);font-weight:700;text-decoration:none}
+
+.stick{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--rule);box-shadow:0 2px 12px rgba(47,95,153,.08);transform:translateY(-100%);transition:transform .2s;backdrop-filter:blur(6px)}
+.stick.on{transform:none}
+.stick .in{max-width:1040px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;gap:18px}
+.stick .home img{height:26px;width:auto;display:block}
+.stick .links{display:flex;gap:4px;margin-left:auto;font-size:14px}
+.stick .links a{color:var(--deep);text-decoration:none;padding:5px 10px;border-radius:20px}
+.stick .links a:hover{background:var(--card)}
+.btn.sm{padding:8px 18px;font-size:14px;box-shadow:none}
+section{scroll-margin-top:64px}
+@media (max-width:760px){.stick .links{display:none}.stick .btn.sm{margin-left:auto}}
