@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /columns/_template.html
+Sitemap: https://sunnyjosa.com/sitemap.xml
