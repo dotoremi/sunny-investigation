@@ -233,3 +233,12 @@ section{scroll-margin-top:64px}
 .topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px)}
 .topbar a.home{display:inline-block;padding:8px 18px;border-radius:30px;background:var(--accent);color:#fff;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 3px 10px rgba(70,125,190,.25);transition:transform .15s}
 .topbar a.home:hover{transform:translateY(-1px)}
+.plan-head .cond .sep{font-style:normal;margin:0 8px;opacity:.7}
+.plan li,.plan-foot,.doc p{text-wrap:pretty}
+@media (max-width:760px){
+  .plan-head .cond>span{display:block}
+  .plan-head .cond .sep{display:none}
+  .plan .col{padding:22px 18px 20px}
+  .plan li{font-size:14.5px;padding-left:26px;letter-spacing:-.01em}
+  .plan-foot{font-size:13.5px;padding:14px 18px;text-wrap:balance}
+}
