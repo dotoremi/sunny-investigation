@@ -165,6 +165,9 @@ footer a{color:var(--muted)}
 .collist li{border-bottom:1px solid var(--rule);padding:18px 4px}
 .collist a{text-decoration:none;color:var(--ink);font-weight:700;font-size:18px}
 .collist .d{display:block;color:var(--muted);font-size:13px;margin-bottom:4px}
+.colask{margin:44px 0 0;background:#fff;border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:var(--r);padding:26px 26px 24px;box-shadow:var(--shadow);text-align:center}
+.colask p{margin:0 0 8px;font-size:15.5px;color:var(--ink)}
+.colask .btn{margin-top:10px}
 .back{display:inline-block;margin-top:40px;color:var(--deep);font-size:15px}
 
 .done{min-height:calc(100vh - 220px);display:grid;place-items:center;padding:60px 20px;background:linear-gradient(180deg,var(--sky) 0,#f6f9fd 60%,#fff 100%)}
