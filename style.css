@@ -252,4 +252,3 @@ section{scroll-margin-top:64px}
 .ab-more a{color:var(--deep)}
 .ab-more{text-wrap:balance}
 .ab-more{max-width:860px}
-@media (max-width:760px){.doc article p,.doc article li{word-break:normal;overflow-wrap:break-word}}
