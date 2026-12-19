@@ -170,6 +170,7 @@ footer a{color:var(--muted)}
 .colcards .card p{font-weight:700;font-size:16px;line-height:1.6}
 .colmore{text-align:right;margin:16px 0 0;font-size:15px}
 .colmore a{color:var(--deep)}
+.doc p.src{margin-top:28px;color:var(--muted);font-size:13px;line-height:1.6}
 .colask{margin:44px 0 0;background:#fff;border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:var(--r);padding:26px 26px 24px;box-shadow:var(--shadow);text-align:center}
 .colask p{margin:0 0 8px;font-size:15.5px;color:var(--ink)}
 .colask .btn{margin-top:10px}
