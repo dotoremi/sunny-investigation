@@ -22,7 +22,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261225b">
+<link rel="stylesheet" href="style.css?v=20261225c">
 </head>
 <body>
 <div class="stick" id="stick" aria-hidden="true">
@@ -189,6 +189,25 @@
 (function(){var b=document.getElementById('stick'),h=document.getElementById('top');
 function f(){var on=h.getBoundingClientRect().bottom<0;b.classList.toggle('on',on);b.setAttribute('aria-hidden',on?'false':'true');}
 addEventListener('scroll',f,{passive:true});f();})();
+</script>
+<script>
+(function(){var b=document.querySelector('.belt');if(!b)return;var ul=b.querySelector('ul');
+var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches,hold=0,pos=0,last=0,down=false,sx=0,sl=0,moved=false;
+function half(){var k=ul.children,n=k.length/2;return k[n].offsetLeft-k[0].offsetLeft}
+function wrap(){var h=half();if(b.scrollLeft>=h)b.scrollLeft-=h;else if(b.scrollLeft<=0)b.scrollLeft+=h}
+function pause(){hold=Date.now()+2500}
+function step(t){var dt=last?Math.min(t-last,50):0;last=t;
+ if(!still&&!down&&Date.now()>hold){pos+=dt*0.04;var n=Math.floor(pos);if(n){b.scrollLeft+=n;pos-=n;wrap()}}
+ requestAnimationFrame(step)}
+b.addEventListener('scroll',function(){if(down||Date.now()<hold)wrap()},{passive:true});
+['touchstart','wheel'].forEach(function(e){b.addEventListener(e,pause,{passive:true})});
+b.addEventListener('touchend',pause,{passive:true});
+b.addEventListener('mouseenter',function(){hold=Infinity});
+b.addEventListener('mouseleave',function(){down=false;b.classList.remove('drag');pause()});
+b.addEventListener('mousedown',function(e){down=true;moved=false;sx=e.pageX;sl=b.scrollLeft;b.classList.add('drag');e.preventDefault()});
+window.addEventListener('mouseup',function(){if(down){down=false;b.classList.remove('drag')}});
+b.addEventListener('mousemove',function(e){if(!down)return;var d=e.pageX-sx;if(Math.abs(d)>3)moved=true;b.scrollLeft=sl-d;wrap();sl=b.scrollLeft;sx=e.pageX});
+b.scrollLeft=1;requestAnimationFrame(step)})();
 </script>
 </body>
 </html>
