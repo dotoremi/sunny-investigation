@@ -264,7 +264,8 @@ section{scroll-margin-top:64px}
 .belt li{flex:0 0 300px;background:#fff;border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:var(--r);box-shadow:0 6px 18px rgba(47,95,153,.08);padding:18px 20px}
 .belt li b{display:block;color:var(--ink);font-size:15.5px;line-height:1.55;margin-bottom:10px}
 .belt li span{display:block;color:var(--deep);font-size:14.5px;line-height:1.6}
-.belt li span::before{content:"→ ";color:var(--accent)}
+.belt li b::before{content:"\201C"}
+.belt li b::after{content:"\201D"}
 @keyframes belt{to{transform:translateX(calc(-50% - 8px))}}
 @media (prefers-reduced-motion:reduce){.belt ul{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.belt li[aria-hidden]{display:none}}
 .voice{margin:30px auto 0;max-width:680px;text-align:center;background:var(--card);border-radius:var(--r);padding:24px 26px}
